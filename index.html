@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy New Year 2026</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #0f0f23, #1a1a2e);
+            color: #fff;
+            font-family: 'Arial', sans-serif;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            position: relative;
+        }
+        .container {
+            text-align: center;
+            z-index: 10;
+        }
+        h1 {
+            font-size: 4rem;
+            text-shadow: 0 0 20px #ff69b4;
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+        @keyframes glow {
+            from { text-shadow: 0 0 20px #ff69b4; }
+            to { text-shadow: 0 0 30px #ff1493; }
+        }
+        .message {
+            font-size: 1.5rem;
+            margin-top: 20px;
+            opacity: 0;
+            transition: opacity 1s;
+        }
+        .message.show {
+            opacity: 1;
+        }
+        .leaf {
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            background: radial-gradient(circle, #ffb6c1, #ff69b4);
+            border-radius: 50%;
+            animation: fall linear infinite;
+            transform-style: preserve-3d;
+        }
+        @keyframes fall {
+            0% { transform: translateY(-100vh) rotateX(0deg) rotateY(0deg); }
+            100% { transform: translateY(100vh) rotateX(360deg) rotateY(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Happy New Year 2026!</h1>
+        <p>May your year be filled with joy, love, and endless possibilities.</p>
+        <div class="message" id="hiddenMessage">
+            <p>[Hello this is killer(Harsh🤭) first of all Happy new year 🎉 kashh 2026 me tumhe itna tang na karu 🙂 vese sorry100+ meri pagalpanti jhelne ke liye thankyou' aur ha mai jantu mai bohot phaltu tarike se baat karta hu uske liye bhi sorry vo mujhe sachi me baat karne ki tameez nahi hai 🥲 per thankyou mere jaise faltu insaan se baat karne ke liye aur apna time Dene ke liye ,maine socha ki ye saal khatam hone wala hai to sab isi saal bhadas nikal du isko agle saal na leke jau taaki vo mere vajah se kharab na ho is liye isme Jo bhi likha hai vo sab 100%sach hai tumhe pata hai pata nahi kyu ...... Chodo kuch nahi and once again sorry mere vajah se jo tumahara mood kharab hua uske liye and thankyou for wasting your time on me . And last question puchna tha agar batana caho tab do you have anyone jiske lliye tumhare heart me l**e jaise felling atti hai naam bata sakti ho ? And let's move with new fire in new year .
+                          Bye 🙂
+Aur ha tum bohot jada achiiiiiiiii larki ho 🖤]</p>
+        </div>
+    </div>
+
+    <script>
+        // Generate falling pink blossom leaves
+        function createLeaf() {
+            const leaf = document.createElement('div');
+            leaf.classList.add('leaf');
+            leaf.style.left = Math.random() * 100 + 'vw';
+            leaf.style.animationDuration = (Math.random() * 5 + 5) + 's';
+            leaf.style.animationDelay = Math.random() * 5 + 's';
+            document.body.appendChild(leaf);
+
+            setTimeout(() => {
+                leaf.remove();
+            }, 10000);
+        }
+
+        setInterval(createLeaf, 300);
+
+        // Password prompt for hidden message
+        setTimeout(() => {
+            const password = prompt("Enter the password to reveal a hidden message:");
+            if (password === "jule") {
+                document.getElementById('hiddenMessage').classList.add('show');
+            } else {
+                alert("Incorrect password. Try again later!");
+            }
+        }, 2000);
+    </script>
+</body>
+</html>
